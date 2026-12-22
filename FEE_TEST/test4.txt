@@ -1,0 +1,47 @@
+Order of Significance – 
+
+1. JS
+2. React
+3. State
+4. Component
+5. Props
+6. Router
+7. Forms
+8. map
+9. filter
+10. Global State
+11. Zustand
+12. Validation
+13. onClick
+14. onSubmit
+15. Nested Routes
+16. Multipages
+17. CSS
+18. UI
+19. UX
+20. Links
+21. Buttons
+22. Web Application
+
+1. JavaScript: JavaScript makes a website work and respond to user actions.
+2. React: React is used to create websites using small and reusable parts.
+3. Components: Components are small parts of a website, like buttons, navbar and cards.
+4. State: State stores data that can change on a website.
+5. Props: Props are used to send data from one component to another.
+6. Global State: Global state helps different components share the same data.
+7. Router: Router helps users move from one page to another.
+8. Multipages: Multipages means having different pages in one website.
+9. Nested Routes: Nested routes are routes inside another route.
+10. Forms: Forms are used to take information from users.
+11. Validation: Validation checks if the information entered by the user is correct.
+12. onClick: onClick works when a user clicks on something.
+13. onSubmit: onSubmit works when a user submits a form.
+14. map(): map is used to show or change every item in an array.
+15. filter(): filter is used to get only the items we need.
+16. Zustand: Zustand is used to manage data shared between different components.
+17. Links: Links help users open another page or website.
+18. Buttons: Buttons help users perform different actions.
+19. CSS: CSS is used to make a website look good with colours and designs.
+20. UI: UI means how a website looks to the user.
+21. UX: UX means how easy and comfortable a website is to use.
+22. Web Application: A web application is a website where users can perform different tasks.

@@ -1,0 +1,63 @@
+which files are there in notes app
+SignIn.jsx
+SignUp.jsx
+Students.jsx
+Notes.jsx
+index.css
+main.jsx
+app.jsx
+Home.jsx
+Protected.jsx
+session.jsx
+supabaseClient.js
+useNotesStore.js
+useAuthStore.js
+useStudentStore.js
+
+what is the need of those files
+SignIn.jsx – For user authentication.
+SignUp.jsx – For new user registration.
+Students.jsx – For student management.
+Notes.jsx – For note management.
+index.css – For styling.
+main.jsx – To initialize the React app.
+App.jsx – To organize the application.
+Home.jsx – To provide a home dashboard.
+Protected.jsx – For route security.
+session.jsx – For session management.
+supabaseClient.js – For database connectivity.
+useNotesStore.js – For notes state management.
+useAuthStore.js – For authentication state management.
+useStudentStore.js – For student state management.
+
+describe what is written there in each files
+SignIn.jsx – Email, password and login button code.
+SignUp.jsx – Registration form code.
+Students.jsx – Student data display code.
+Notes.jsx – Add, edit and delete notes code.
+index.css – CSS styling.
+main.jsx – React rendering and imports.
+App.jsx – Routing and component imports.
+Home.jsx – Dashboard layout and navigation.
+Protected.jsx – Authentication checking logic.
+session.jsx – Session handling code.
+supabaseClient.js – Supabase URL, key and client setup.
+useNotesStore.js – Notes CRUD functions.
+useAuthStore.js – Login, signup and logout functions.
+useStudentStore.js – Student data fetching functions.
+
+descibe the flow of the system
+main.jsx – Starts the React application.
+App.jsx – Loads routes and components.
+SignUp.jsx – New user creates an account.
+SignIn.jsx – Existing user logs in.
+useAuthStore.js – Handles authentication.
+supabaseClient.js – Connects to Supabase.
+session.jsx – Maintains the login session.
+Protected.jsx – Checks whether the user is logged in.
+Home.jsx – Opens the home dashboard.
+Students.jsx – Displays student information.
+Notes.jsx – Allows users to manage notes.
+useStudentStore.js – Manages student data.
+useNotesStore.js – Manages notes data.
+index.css – Styles the entire application.
